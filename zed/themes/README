@@ -1,0 +1,19 @@
+workspace-zed-theme
+===================
+
+A personalized Zed theme based on Mhammed Talhaouy Theme.
+
+Credits
+-------
+
+* Original theme: Mhammed Talhaouy
+* Original repository: https://github.com/tal7aouy/theme
+* Original license: MIT
+
+Modifications
+-------------
+
+This version includes personal adjustments to the original color palette, editor
+interface, syntax highlighting, and terminal colors.
+
+Maintained as part of my personal dotfiles.
